@@ -1,0 +1,6 @@
+{
+  "name": "Vantage BI — Sales & Revenue Analytics Dashboard",
+  "description": "Interactive Sales and Revenue Analytics Dashboard supporting Excel, CSV, and Database imports, dynamic KPIs, Chart.js visualizations, multi-dimensional slicers, and PDF/Excel/CSV reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
